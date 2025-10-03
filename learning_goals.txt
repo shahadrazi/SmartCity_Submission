@@ -1,0 +1,3 @@
+1. Improve my backend development Skills by building real-world projects using node.js
+2. Learn how to optimize APIs for better performance and scalability.
+3. Gain knowledge in git and github for version control and collabration.
